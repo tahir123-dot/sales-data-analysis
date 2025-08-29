@@ -1,0 +1,101 @@
+TransactionID,Date,Product,Category,Quantity,UnitPrice,TotalAmount,PaymentMethod
+1,2023-01-01,Headphones,Accessories,9,927,8343,Cash
+2,2023-01-02,Monitor,Electronics,5,387,1935,Cash
+3,2023-01-03,Tablet,Electronics,1,871,871,PayPal
+4,2023-01-04,Monitor,Accessories,3,1236,3708,PayPal
+5,2023-01-05,Monitor,Accessories,8,1006,8048,PayPal
+6,2023-01-06,Mobile,Accessories,6,210,1260,Cash
+7,2023-01-07,Tablet,Electronics,8,850,6800,Cash
+8,2023-01-08,Tablet,Accessories,9,447,4023,PayPal
+9,2023-01-09,Tablet,Electronics,4,1350,5400,PayPal
+10,2023-01-10,Monitor,Electronics,1,865,865,Cash
+11,2023-01-11,Headphones,Accessories,1,1465,1465,PayPal
+12,2023-01-12,Tablet,Accessories,4,1208,4832,Credit Card
+13,2023-01-13,Monitor,Electronics,7,1268,8876,Cash
+14,2023-01-14,Mobile,Electronics,2,450,900,PayPal
+15,2023-01-15,Headphones,Accessories,3,689,2067,Cash
+16,2023-01-16,Mobile,Accessories,1,1106,1106,Credit Card
+17,2023-01-17,Headphones,Accessories,5,737,3685,Cash
+18,2023-01-18,Monitor,Electronics,1,509,509,Cash
+19,2023-01-19,Laptop,Electronics,8,1004,8032,Cash
+20,2023-01-20,Headphones,Electronics,1,519,519,Cash
+21,2023-01-21,Mobile,Electronics,1,1448,1448,Credit Card
+22,2023-01-22,Monitor,Electronics,2,1095,2190,Cash
+23,2023-01-23,Headphones,Electronics,2,799,1598,Cash
+24,2023-01-24,Laptop,Accessories,6,87,522,PayPal
+25,2023-01-25,Laptop,Electronics,7,279,1953,Cash
+26,2023-01-26,Tablet,Electronics,5,1438,7190,PayPal
+27,2023-01-27,Tablet,Electronics,1,612,612,Credit Card
+28,2023-01-28,Mobile,Accessories,1,487,487,Credit Card
+29,2023-01-29,Headphones,Electronics,3,1356,4068,Credit Card
+30,2023-01-30,Headphones,Electronics,2,76,152,Credit Card
+31,2023-01-31,Tablet,Accessories,5,275,1375,PayPal
+32,2023-02-01,Headphones,Electronics,6,1350,8100,Cash
+33,2023-02-02,Headphones,Electronics,7,847,5929,Credit Card
+34,2023-02-03,Laptop,Electronics,4,333,1332,Cash
+35,2023-02-04,Tablet,Electronics,7,928,6496,PayPal
+36,2023-02-05,Monitor,Electronics,8,1009,8072,PayPal
+37,2023-02-06,Tablet,Accessories,1,502,502,PayPal
+38,2023-02-07,Monitor,Accessories,6,1069,6414,Credit Card
+39,2023-02-08,Laptop,Accessories,8,865,6920,Cash
+40,2023-02-09,Mobile,Electronics,5,708,3540,Cash
+41,2023-02-10,Headphones,Electronics,4,596,2384,Cash
+42,2023-02-11,Laptop,Electronics,2,1265,2530,PayPal
+43,2023-02-12,Headphones,Accessories,6,1122,6732,Credit Card
+44,2023-02-13,Mobile,Electronics,6,66,396,PayPal
+45,2023-02-14,Mobile,Electronics,1,1245,1245,PayPal
+46,2023-02-15,Laptop,Accessories,9,1293,11637,Cash
+47,2023-02-16,Mobile,Electronics,6,207,1242,PayPal
+48,2023-02-17,Monitor,Accessories,3,526,1578,Cash
+49,2023-02-18,Mobile,Accessories,4,1119,4476,Credit Card
+50,2023-02-19,Headphones,Accessories,4,1446,5784,Cash
+51,2023-02-20,Headphones,Electronics,3,567,1701,Credit Card
+52,2023-02-21,Headphones,Electronics,3,148,444,Cash
+53,2023-02-22,Headphones,Electronics,3,1110,3330,PayPal
+54,2023-02-23,Monitor,Electronics,4,329,1316,PayPal
+55,2023-02-24,Tablet,Electronics,7,1422,9954,Credit Card
+56,2023-02-25,Laptop,Electronics,4,546,2184,Credit Card
+57,2023-02-26,Headphones,Electronics,9,351,3159,Credit Card
+58,2023-02-27,Mobile,Accessories,1,230,230,Cash
+59,2023-02-28,Headphones,Electronics,8,656,5248,Cash
+60,2023-03-01,Mobile,Accessories,7,1172,8204,Credit Card
+61,2023-03-02,Mobile,Electronics,2,749,1498,PayPal
+62,2023-03-03,Headphones,Electronics,8,1042,8336,Cash
+63,2023-03-04,Monitor,Electronics,1,1189,1189,Cash
+64,2023-03-05,Mobile,Accessories,9,240,2160,Cash
+65,2023-03-06,Mobile,Accessories,9,302,2718,Credit Card
+66,2023-03-07,Headphones,Accessories,2,1030,2060,Credit Card
+67,2023-03-08,Mobile,Accessories,7,977,6839,Credit Card
+68,2023-03-09,Mobile,Electronics,3,1234,3702,Credit Card
+69,2023-03-10,Headphones,Accessories,7,1329,9303,Credit Card
+70,2023-03-11,Headphones,Electronics,9,1396,12564,PayPal
+71,2023-03-12,Laptop,Electronics,4,177,708,PayPal
+72,2023-03-13,Monitor,Accessories,1,67,67,Credit Card
+73,2023-03-14,Monitor,Accessories,2,615,1230,Cash
+74,2023-03-15,Mobile,Accessories,1,619,619,Credit Card
+75,2023-03-16,Monitor,Accessories,5,1396,6980,PayPal
+76,2023-03-17,Mobile,Accessories,5,735,3675,PayPal
+77,2023-03-18,Laptop,Accessories,7,675,4725,Cash
+78,2023-03-19,Headphones,Accessories,9,1361,12249,PayPal
+79,2023-03-20,Headphones,Accessories,9,903,8127,Credit Card
+80,2023-03-21,Headphones,Electronics,3,1011,3033,Cash
+81,2023-03-22,Monitor,Accessories,3,204,612,Credit Card
+82,2023-03-23,Laptop,Accessories,3,539,1617,Credit Card
+83,2023-03-24,Monitor,Electronics,4,1459,5836,Cash
+84,2023-03-25,Monitor,Accessories,8,834,6672,Credit Card
+85,2023-03-26,Laptop,Electronics,6,1177,7062,PayPal
+86,2023-03-27,Laptop,Electronics,8,1466,11728,Credit Card
+87,2023-03-28,Laptop,Accessories,1,295,295,Cash
+88,2023-03-29,Laptop,Electronics,8,1249,9992,Cash
+89,2023-03-30,Headphones,Electronics,4,1112,4448,Cash
+90,2023-03-31,Tablet,Electronics,1,808,808,Credit Card
+91,2023-04-01,Tablet,Electronics,8,587,4696,Cash
+92,2023-04-02,Laptop,Accessories,4,970,3880,Cash
+93,2023-04-03,Tablet,Electronics,6,457,2742,Credit Card
+94,2023-04-04,Tablet,Accessories,8,574,4592,PayPal
+95,2023-04-05,Laptop,Electronics,4,877,3508,Credit Card
+96,2023-04-06,Tablet,Electronics,3,952,2856,Cash
+97,2023-04-07,Monitor,Electronics,9,85,765,Cash
+98,2023-04-08,Mobile,Electronics,3,734,2202,Credit Card
+99,2023-04-09,Mobile,Accessories,9,69,621,PayPal
+100,2023-04-10,Laptop,Accessories,2,370,740,Cash
